@@ -231,7 +231,6 @@ document.querySelectorAll('a[data-pack]').forEach(function(a){
   });
 });
 // Lead: formulaire -> Google Sheet + message dyal chokr
-var SHEET_URL = "";
 document.getElementById('leadForm').addEventListener('submit', function(e){
   e.preventDefault();
   var f=this, btn=f.querySelector('button[type=submit]');
@@ -253,9 +252,13 @@ document.getElementById('leadForm').addEventListener('submit', function(e){
       '</div>';
     setTimeout(function(){ window.location.href='https://wa.me/212718121662?text='+msg; }, 1800);
   };
-  if(SHEET_URL){
-    fetch(SHEET_URL,{method:'POST',mode:'no-cors',body:data}).then(done,done);
-  } else { done(); }
+  var mail={_subject:'Lead jdid: '+n+' ('+(chosenPack||'')+')', _template:'table', _captcha:'false',
+    Smiya:n, WhatsApp:ph, Kanbi3:b, 'Page/Store':lk, 'Commandes/jour':od, Budget:bu, Service:chosenPack, Source:src, Page:location.href};
+  var fin=false, go=function(){ if(!fin){ fin=true; done(); } };
+  try{
+    fetch('https://formsubmit.co/ajax/mstafasaadawi@gmail.com',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(mail),keepalive:true}).then(go,go);
+  }catch(err){ go(); }
+  setTimeout(go, 2500);
 });
 </script>
 
