@@ -1,0 +1,343 @@
+<!doctype html>
+<html lang="fr" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mç Tabia, restaurant familial à Aït Melloul</title>
+<meta name="description" content="Restaurant familial à Aït Melloul : cordon bleu maison, pasticcio, pizzas, salades et jus frais. Ouvert de 8 h à minuit, fermé le mercredi. 06 64 29 52 87.">
+<meta property="og:type" content="restaurant.restaurant">
+<meta property="og:title" content="Mç Tabia, restaurant familial à Aït Melloul">
+<meta property="og:description" content="Cordon bleu maison, pasticcio, pizzas et jus frais. Voir la carte et préparer sa commande.">
+<meta property="og:image" content="img/salle.jpg">
+<meta name="theme-color" content="#1a120c">
+<link rel="icon" href="img/logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lalezar&family=Montserrat:wght@400;500;600;700&family=Tajawal:wght@400;500;700&family=Yeseva+One&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Restaurant","name":"Mç Tabia","telephone":"+212664295287","priceRange":"50–100 MAD","servesCuisine":["Marocaine","Pizza","Burgers"],"address":{"@type":"PostalAddress","streetAddress":"8FQX+42V","addressLocality":"Aït Melloul","postalCode":"80000","addressCountry":"MA"},"geo":{"@type":"GeoCoordinates","latitude":30.3380704,"longitude":-9.502693},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Thursday","Friday","Saturday","Sunday"],"opens":"08:00","closes":"00:00"}]}
+</script>
+<style>
+/* Couleurs prises dans la salle : velours pétrole, coussins moutarde, chaises bordeaux, bois, bambou */
+:root{color-scheme:light;--velours:#0f3d3f;--velours2:#0a2c2e;--moutarde:#e0a03a;--bordeaux:#7d1522;--bois:#1a120c;--platre:#f3f3f1;--encre:#1b1714;--titre:"Yeseva One",Georgia,serif;--texte:Montserrat,system-ui,sans-serif;--g:max(5vw,18px)}
+html[lang=ar]{--titre:Lalezar,Tajawal,sans-serif;--texte:Tajawal,system-ui,sans-serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--velours);color:var(--encre);font:500 16px/1.6 var(--texte);overflow-x:clip}
+html[lang=ar] body{font-size:18px}
+img,svg{display:block;max-width:100%}
+h1,h2,h3{font-family:var(--titre);font-weight:400;line-height:1.08;margin:0;text-wrap:balance}
+h2{font-size:clamp(34px,5vw,52px)}
+p{margin:0}
+a{color:inherit}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--moutarde);outline-offset:3px}
+.in{max-width:1240px;margin:auto}
+.band{padding:clamp(56px,8vw,104px) var(--g);position:relative}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:10px 24px;border-radius:14px;border:2px solid transparent;background:var(--moutarde);color:#1b1208;font-weight:700;text-decoration:none;transition:transform .15s}
+.btn:active{transform:scale(.97)}
+.btn.line{background:none;border-color:currentColor;color:inherit}
+
+header{position:sticky;top:0;z-index:20;background:var(--bois);color:#fff}
+header .in{display:flex;align-items:center;gap:clamp(12px,2.4vw,30px);padding:9px var(--g);max-width:none}
+header .logo{display:flex;align-items:center;gap:11px;text-decoration:none;font:400 21px var(--titre);margin-inline-end:auto;white-space:nowrap}
+header img{width:46px;height:46px}
+nav{display:flex;gap:clamp(12px,2.2vw,28px)}
+nav a{text-decoration:none;font-weight:600;font-size:15px;padding:10px 0}
+nav a:hover{color:var(--moutarde)}
+#lang{background:none;border:1.5px solid #ffffff66;border-radius:11px;min-width:46px;height:44px;font:700 15px Tajawal,sans-serif}
+header .btn{min-height:44px;padding:6px 18px;font-size:15px;white-space:nowrap}
+
+/* Le plafond : lattes de bois, lampes en bambou */
+.lattes{height:22px;background:repeating-linear-gradient(90deg,#a8693a 0 13px,#7d4822 13px 15px,#120c08 15px 20px);border-bottom:5px solid #2b1a0e}
+.hero{position:relative;color:#fff;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.02fr);min-height:min(760px,calc(100svh - 90px));background:var(--velours);overflow:hidden}
+.hero .mots{padding:170px 40px 56px var(--g);align-self:end;position:relative;z-index:2}
+html[dir=rtl] .hero .mots{padding:170px var(--g) 56px 40px}
+.hero h1{font-size:clamp(60px,8vw,116px);line-height:.95;white-space:nowrap}
+.hero .mots>p{font-size:clamp(17px,1.5vw,20px);max-width:33ch;margin:20px 0 28px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.note{display:flex;align-items:center;gap:14px;margin-top:34px;text-decoration:none;width:fit-content}
+.note b{font:400 44px/1 var(--titre)}
+.note span{font-size:15px;line-height:1.4}
+.note i{font-style:normal;color:var(--moutarde);letter-spacing:2px;display:block}
+.photo{position:relative}
+.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 42%}
+.photo svg{position:absolute;inset-block:0;inset-inline-start:-1px;height:100%;width:90px;fill:var(--velours)}
+html[dir=rtl] .photo svg{transform:scaleX(-1)}
+.lampes{position:absolute;top:0;inset-inline-start:0;width:49%;height:190px;z-index:1;pointer-events:none}
+.lampes div{position:absolute;top:0;transform-origin:50% 0;animation:b 7s ease-in-out infinite alternate}
+.lampes div:nth-child(2){animation-delay:-3s}.lampes div:nth-child(3){animation-delay:-5s}.lampes div:nth-child(4){animation-delay:-1.5s}
+@keyframes b{from{transform:rotate(-1.6deg)}to{transform:rotate(1.6deg)}}
+
+.gouts{background:var(--moutarde);color:#231506}
+.gouts .in{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,44px);margin-top:36px}
+.gouts figure{margin:0}
+.gouts figure img,.gouts figure svg{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:44% 56% 52% 48%/54% 46% 54% 46%}
+.gouts figure:nth-child(2) img{border-radius:56% 44% 45% 55%/46% 55% 45% 54%}
+.gouts h3{font-size:27px;margin:20px 0 6px}
+
+.carte{background-color:var(--platre);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120' fill='none' stroke='%23000' stroke-opacity='.055' stroke-width='2'%3E%3Cpath d='M60 12l14 34 34-14-14 34 0 0-14 34-34-14 14-34zM60 12L46 46 12 32l14 34-14 34 34-14 14 34 14-34 34 14-14-34 14-34'/%3E%3Cpath d='M0 0l26 66M120 0L94 66M0 120l46-34M120 120L74 86'/%3E%3C/svg%3E")}
+.coin{position:absolute;width:clamp(90px,14vw,190px);fill:var(--moutarde)}
+.coin.a{top:0;left:0}.coin.b{bottom:0;right:0;transform:rotate(180deg)}
+.carte .tete{position:relative;display:flex;flex-wrap:wrap;gap:12px 48px;align-items:end;justify-content:space-between;padding-top:clamp(10px,3vw,30px)}
+.carte .tete p{max-width:44ch}
+.chips{position:sticky;top:64px;z-index:9;display:flex;gap:9px;overflow-x:auto;padding:13px var(--g);margin:26px calc(var(--g)*-1) 30px;background:#f3f3f1f2;border-block:1px solid #0002;scrollbar-width:none}
+.chips a{flex:none;text-decoration:none;font-weight:600;font-size:15px;padding:9px 16px;border-radius:11px;border:1.5px solid var(--encre);min-height:44px}
+.chips a:hover,.chips a.on{background:var(--encre);color:#fff}
+#menu{columns:2;column-gap:clamp(32px,6vw,90px);position:relative}
+#menu section{break-inside:avoid;padding-bottom:44px;scroll-margin-top:150px}
+#menu h3{display:inline-block;font-size:30px;color:#a96c10;border:2px solid var(--encre);border-radius:12px;padding:7px 18px 9px;margin-bottom:12px;background:#fff8}
+.plat{display:flex;align-items:center;gap:12px;min-height:54px;padding:4px 0;border-bottom:1px solid #0000001f}
+.plat .n{flex:1;font:400 20px/1.25 var(--titre)}
+html[lang=ar] #menu .plat .n{font-family:"Yeseva One",serif;direction:ltr;text-align:right}
+.plat .p{font-weight:700;white-space:nowrap}.plat small{font-weight:600;font-size:13px}
+.add{width:44px;height:44px;flex:none;border-radius:12px;border:1.5px solid var(--encre);background:#fff;font:700 21px/1 Montserrat,sans-serif;display:grid;place-items:center}
+.add:hover{background:var(--moutarde)}
+.add.on{background:var(--velours);color:#fff;border-color:var(--velours);font-size:16px}
+.add.t{width:auto;padding:0 10px;font-size:14px;white-space:nowrap}
+.garn{padding-top:12px}
+
+.salle{color:#fff}
+.salle .in{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:16px}
+.salle .t{grid-column:1/6;align-self:center;padding-inline-end:20px}
+.salle .t p{margin-top:18px;max-width:42ch}
+.salle img{width:100%;height:100%;object-fit:cover;border-radius:22px}
+.salle .g1{grid-column:6/9;height:440px}.salle .g2{grid-column:9/13;height:440px}.salle .g3{grid-column:1/5;height:320px}.salle .g4{grid-column:5/9;height:320px}.salle .g5{grid-column:9/13;height:320px}
+
+.avis{background:var(--bordeaux);color:#fff}
+.avis .tete{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:20px 40px}
+.avis .big{margin-top:22px;display:flex;align-items:center;gap:18px}
+.avis .big b{font:400 clamp(76px,10vw,128px)/.9 var(--titre);color:var(--moutarde)}
+#avis-l{display:grid;grid-auto-flow:column;grid-auto-columns:min(400px,84%);gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;margin:38px calc(var(--g)*-1) 0;padding:0 var(--g) 10px;scroll-padding:var(--g);scrollbar-color:var(--moutarde) transparent}
+#avis-l blockquote{scroll-snap-align:start;margin:0;background:#5d0d18;border-radius:22px;padding:28px;display:flex;flex-direction:column;gap:18px;direction:ltr;text-align:left;font-family:Montserrat,sans-serif;font-size:16px}
+#avis-l p{flex:1}
+#avis-l cite{font-style:normal;font-weight:700}
+#avis-l cite small{display:block;font-weight:500;font-size:14px;color:#f1cfd2}
+.fl{display:flex;gap:10px;direction:ltr}.fl button{width:48px;height:48px;border-radius:13px;border:2px solid #fff;background:none;font-size:20px}
+.fl button:hover{background:#fff;color:var(--bordeaux)}
+
+.venir{background:var(--velours2);color:#fff}
+.venir .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(30px,6vw,90px);align-items:center}
+#horloge{width:100%;max-width:480px;margin:auto}
+#etat{display:flex;align-items:center;gap:12px;font-size:19px;font-weight:700;margin:16px 0 26px}
+#etat::before{content:"";width:14px;height:14px;border-radius:50%;background:#d8515f}
+#etat.ok::before{background:#8ed15a;box-shadow:0 0 0 6px #8ed15a33}
+.jours{list-style:none;margin:0 0 26px;padding:0}
+.jours li{display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px solid #ffffff26}
+.jours li.auj{color:var(--moutarde);font-weight:700}
+.jours bdi{font-variant-numeric:tabular-nums}
+.venir address{font-style:normal;margin-bottom:24px}
+.venir address a{font:400 34px/1.3 var(--titre);text-decoration:none}
+
+footer{background:var(--bois);color:#d9cfc6;padding:34px var(--g) 110px;font-size:15px}
+footer .in{display:flex;flex-wrap:wrap;gap:16px 40px;align-items:center;justify-content:space-between}
+footer img{width:64px}
+
+#barre{position:fixed;z-index:30;inset-inline:16px;bottom:max(16px,env(safe-area-inset-bottom));max-width:520px;margin:auto;display:flex;justify-content:space-between;align-items:center;min-height:60px;padding:8px 22px;border:0;border-radius:18px;background:var(--moutarde);color:#1b1208;font-weight:700;box-shadow:0 10px 34px #0007}
+#barre[hidden]{display:none}
+dialog{border:0;padding:0;color:var(--encre);background:var(--platre);width:min(520px,100%);max-width:none;margin:auto auto 0;border-radius:26px 26px 0 0;max-height:90dvh}
+dialog::backdrop{background:#0a1a1bcc}
+dialog form{padding:26px 24px max(24px,env(safe-area-inset-bottom))}
+dialog .h{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px}
+dialog h2{font-size:32px}
+.lg{display:flex;align-items:center;gap:8px;padding:7px 0;border-bottom:1px solid #0002}
+.lg span{flex:1}.lg b{min-width:24px;text-align:center}.lg em{font-style:normal;font-weight:700;min-width:66px;text-align:end}
+.total{display:flex;justify-content:space-between;font:400 26px var(--titre);padding:16px 0}
+.mode{display:flex;gap:10px;border:0;padding:0;margin:0 0 14px}
+.mode label{flex:1;text-align:center;border:1.5px solid var(--encre);border-radius:12px;padding:10px;font-weight:600}
+.mode label:has(:checked){background:var(--velours);color:#fff}
+.mode label:has(:focus-visible){outline:3px solid var(--moutarde)}
+.mode input{position:absolute;opacity:0}
+.ch{display:block;font-weight:600;font-size:15px;margin-bottom:12px}
+.ch input{display:block;width:100%;min-height:48px;font:500 16px var(--texte);border:1.5px solid #0006;border-radius:12px;padding:8px 14px;background:#fff;margin-top:4px}
+dialog .btn{width:100%;margin-top:6px}
+dialog .aide{font-size:14px;margin-top:12px;text-align:center}
+
+@media(max-width:900px){
+ nav{display:none}
+ .hero{grid-template-columns:minmax(0,1fr);min-height:0}
+ .photo{height:min(92vw,440px);grid-row:1}
+ .photo svg{display:none}
+ .photo::after{content:"";position:absolute;inset:auto 0 0;height:90px;background:linear-gradient(transparent,var(--velours))}
+ .hero .mots,html[dir=rtl] .hero .mots{padding:6px var(--g) 48px}
+ .lampes{display:none}
+ .salle .t{grid-column:1/-1;padding:0 0 16px}
+ .salle .in img{grid-column:span 6;height:46vw}.salle .in .g1{grid-column:1/-1;height:80vw}
+ .venir .in{grid-template-columns:minmax(0,1fr)}
+}
+@media(max-width:760px){
+ #menu{columns:1}
+ .gouts .in{grid-template-columns:minmax(0,1fr)}
+ .gouts figure{display:grid;grid-template-columns:116px minmax(0,1fr);gap:0 18px;align-items:center}
+ .gouts figure h3{margin:0 0 4px}
+ header .btn .l{display:none}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header><div class="in">
+ <a class="logo" href="#haut"><img src="img/logo.svg" alt="">Mç Tabia</a>
+ <nav>
+  <a href="#carte" data-ar="المينيو">La carte</a><a href="#salle" data-ar="القاعة">La salle</a><a href="#avis" data-ar="آراء الزبناء">Avis</a><a href="#venir" data-ar="الموقع والأوقات">Venir</a>
+ </nav>
+ <button id="lang" type="button" aria-label="العربية">ع</button>
+ <a class="btn" href="tel:+212664295287"><span class="l" data-ar="عيّط">Appeler</span><bdi dir="ltr">06 64 29 52 87</bdi></a>
+</div></header>
+<main id="haut">
+<div class="lattes"></div>
+<section class="hero">
+ <div class="lampes" id="lampes" aria-hidden="true"></div>
+ <div class="mots">
+  <h1><bdi>Mç Tabia</bdi></h1>
+  <p data-ar="مطعم عائلي فأيت ملول: كوردون بلو ديال الدار، باستيتشيو، بيتزا وعصائر طبيعية.">Restaurant familial à Aït Melloul. Cordon bleu maison, pasticcio, pizzas et jus de fruits frais.</p>
+  <div class="cta">
+   <a class="btn" href="#carte" data-ar="شوف المينيو وطلب">Voir la carte et commander</a>
+   <a class="btn line" href="https://www.google.com/maps/dir/?api=1&destination=30.3380704,-9.502693" data-ar="الطريق">Itinéraire</a>
+  </div>
+  <a class="note" href="#avis"><b>4,6</b><span><i aria-hidden="true">★★★★★</i><span data-ar="500 رأي فـ Google">500 avis sur Google</span></span></a>
+ </div>
+ <div class="photo"><img src="img/salle.jpg" alt="La salle de Mç Tabia : plafond en lattes de bois, lampes en bambou, banquettes en velours et coussins moutarde">
+  <svg viewBox="0 0 90 760" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0H62C40 70 84 120 70 200S14 300 34 390 88 490 62 580 20 680 48 760H0Z"/></svg></div>
+</section>
+
+<section class="band gouts">
+ <div class="in" style="display:block;margin-top:0"><h2 data-ar="داكشي اللي كينصحو بيه الزبناء">Ce que les clients recommandent</h2></div>
+ <div class="in">
+  <figure><img src="img/cordon-bleu.jpg" alt="Cordon bleu en bouchées panées, sauce verte aux herbes et purée"><figcaption><h3 data-ar="كوردون بلو ديال الدار">Le cordon bleu maison</h3><p data-ar="58 درهم، ولا نسخة Tabi3a بـ 68 درهم، مع القرنيش اللي بغيتي.">58 dh, ou 68 dh en version Tabi3a, avec l’accompagnement de votre choix.</p></figcaption></figure>
+  <figure><img src="img/jus.jpg" alt="Un jus frais et un mojito aux fruits rouges servis avec des olives"><figcaption><h3 data-ar="العصائر الطبيعية">Les jus frais</h3><p data-ar="السوسي بالحليب 22 درهم، بالليمون 24 درهم، وعشرة ديال النكهات خرين.">Le Soussi au lait à 22 dh, à l’orange à 24 dh, et dix autres recettes.</p></figcaption></figure>
+  <figure><img src="img/the.jpg" alt="Thé versé de haut, menthe fraîche et pain maison"><figcaption><h3 data-ar="أتاي والحلويات">Le thé et les pâtisseries</h3><p data-ar="غالبا كيتقدمو هدية فاللخر ديال الماكلة. خلي ليهم شي بلاصة.">Souvent offerts en fin de repas. Gardez un peu de place.</p></figcaption></figure>
+ </div>
+</section>
+
+<section class="band carte" id="carte">
+ <svg class="coin a" viewBox="0 0 190 130" aria-hidden="true"><path d="M0 0H190C166 6 170 36 166 62 158 106 112 116 80 108 44 100 14 100 0 130Z"/></svg>
+ <svg class="coin b" viewBox="0 0 190 130" aria-hidden="true"><path d="M0 0H190C166 6 170 36 166 62 158 106 112 116 80 108 44 100 14 100 0 130Z"/></svg>
+ <div class="in">
+  <div class="tete"><h2 data-ar="المينيو">La carte</h2><p data-ar="كليكي على + باش توجد الطلب ديالك، ومن بعد صيفطو لينا فواتساب.">Touchez + pour préparer votre commande, puis envoyez-la au restaurant par WhatsApp.</p></div>
+  <div class="chips" id="chips"></div>
+  <div id="menu"></div>
+ </div>
+</section>
+
+<section class="band salle" id="salle"><div class="in">
+ <div class="t"><h2 data-ar="خشب، بامبو وقطيفة">Du bois, du bambou et du velours</h2><p data-ar="طبيعة هي السمية ديال الدار وحتى الديكور ديالها: طبالي ديال الخشب، لامبات ديال البامبو، وماگانة مصاوبة من طراف الجدوع. قاعة هادية للعائلة والصحاب، وتيراس للبرا.">Tabi3a veut dire nature, et la maison la prend au mot : tables en bois brut, lampes en bambou, horloge en rondins. Une salle calme pour la famille et les amis, une terrasse pour le soir.</p></div>
+ <img class="g1" src="img/salle.jpg" loading="lazy" alt="L’horloge en rondins, les ampoules sur corde et la banquette aux coussins moutarde" style="object-position:0 45%">
+ <img class="g2" src="img/terrasse.jpg" loading="lazy" alt="Table en bois côté rue, plantes vertes et jus soussi">
+ <img class="g3" src="img/pasticcio.jpg" loading="lazy" alt="Pasticcio gratiné dans son bol en terre">
+ <img class="g4" src="img/pizza.jpg" loading="lazy" alt="Pizza au fromage et aux olives">
+ <img class="g5" src="img/burger.jpg" loading="lazy" alt="Burger au pain maison et frites sur planche en bois">
+</div></section>
+
+<section class="band avis" id="avis"><div class="in">
+ <div class="tete"><div><h2 data-ar="شنو كيقولو الزبناء">Ce qu’ils en disent</h2><div class="big"><b>4,6</b><span data-ar="على 5، من 500 رأي فـ Google">sur 5, d’après 500 avis Google</span></div></div>
+ <div class="fl"><button type="button" id="av-p" aria-label="Avis précédents">←</button><button type="button" id="av-n" aria-label="Avis suivants">→</button></div></div>
+ <div id="avis-l" tabindex="0" aria-label="Avis clients"></div>
+ <p style="margin-top:26px"><a href="https://www.google.com/maps/search/?api=1&query=M%C3%A7%20Tabia&query_place_id=ChIJ6YdP7VvHsw0RFom_9QDYi1g" data-ar="شوف كاع الآراء ولا كتب رأيك فـ Google">Lire tous les avis ou laisser le vôtre sur Google</a></p>
+</div></section>
+
+<section class="band venir" id="venir"><div class="in">
+ <svg id="horloge" viewBox="-160 -160 320 320" role="img" aria-label="Horloge en rondins de bois à l’heure d’Aït Melloul"></svg>
+ <div><h2 data-ar="مرحبا بيكم">Passez nous voir</h2><p id="etat" role="status"></p>
+  <ul class="jours" id="jours"></ul>
+  <address><a href="tel:+212664295287"><bdi dir="ltr">06 64 29 52 87</bdi></a><br><bdi>8FQX+42V, Aït Melloul 80000</bdi></address>
+  <div class="cta"><a class="btn" href="https://www.google.com/maps/dir/?api=1&destination=30.3380704,-9.502693" data-ar="الطريق فـ Google Maps">Itinéraire Google Maps</a><a class="btn line" href="tel:+212664295287" data-ar="حجز طابلة">Réserver par téléphone</a></div></div>
+</div></section>
+</main>
+<footer><div class="in"><img src="img/logo.svg" alt="Mç Tabia"><span data-ar="مطعم عائلي، أيت ملول">Restaurant familial, Aït Melloul</span><span data-ar="الأثمنة بالدرهم، قابلة للتغيير">Prix en dirhams, susceptibles de changer</span></div></footer>
+
+<button id="barre" type="button" hidden><span id="b-n"></span><span id="b-t"></span></button>
+<dialog id="panier" aria-labelledby="p-t"><form method="dialog">
+ <div class="h"><h2 id="p-t" data-ar="الطلب ديالك">Votre commande</h2><button class="add" value="x" aria-label="Fermer">×</button></div>
+ <div id="lignes"></div><div class="total"><span data-ar="المجموع">Total</span><bdi id="tot"></bdi></div>
+ <fieldset class="mode"><label><input type="radio" name="mode" id="m-place" value="Sur place" checked><span data-ar="فالمطعم">Sur place</span></label><label><input type="radio" name="mode" id="m-emp" value="À emporter"><span data-ar="نديها معايا">À emporter</span></label></fieldset>
+ <label class="ch"><span data-ar="السمية">Votre nom</span><input id="nom" autocomplete="name"></label>
+ <label class="ch"><span data-ar="الوقت ولا ملاحظة (القرنيش، بلا بصلة...)">Heure ou précision (accompagnement, sans oignon…)</span><input id="mot"></label>
+ <a class="btn" id="envoi" target="_blank" rel="noopener" data-ar="صيفط فواتساب">Envoyer par WhatsApp</a>
+ <p class="aide" data-ar="الطلب كيتأكد غير من بعد ما يجاوبك المطعم.">La commande est confirmée quand le restaurant vous répond.</p>
+</form></dialog>
+
+<script>
+{
+const TEL='212664295287', $=i=>document.getElementById(i);
+// [titre, titre arabe, plats: [nom, prix] ou [nom, prix S, prix G]]
+const CARTE=[
+['Plats','الأطباق',[['Émincé de poulet',55],['Tabi3a kafta',68],['Filet de poulet sauce citron',65],['Poulet au miel et à l’ail',60],['Mt kafta',58],['Wok de poulet',65],['Wok de calamar',75],['Cordon bleu',58],['Cordon bleu Tabi3a',68]]],
+['Accompagnements','القرنيش',[['Extra',8],['Potatoes',15]],['Au choix avec les plats : pâtes, riz, frites, purée ou légumes sautés.','مع الأطباق على حساب الاختيار: پاط، روز، فريت، پيري ولا خضرة مقلية.']],
+['Pizzas','البيتزا',[['Dinde',38,48],['Margarita',25,38],['4 saisons',44,57],['4 fromages',38,48],['Thon',34,46],['Viande hachée',38,48],['Fruits de mer',44,58],['Végétarienne',28,40]]],
+['Pasticcio','باستيتشيو',[['Pasticcio poulet',35],['Pasticcio mixte',40],['Pasticcio viande hachée',38],['Pasticcio escalope',38],['Pasticcio fruits de mer',42]]],
+['Burgers','البرغر',[['Crispy burger beef',48],['Crispy burger chicken',48]]],
+['Sandwiches','السندويتشات',[['Sandwich tender',42],['Sandwich poulet avocat',31]]],
+['Tacos','الطاكوس',[['Tacos Tabi3a',38],['Tacos avocat',45]]],
+['Rolls','الرولز',[['Rolls dinde',37],['Rolls escalope',39],['Rolls mixte',41],['Rolls fruits de mer',40]]],
+['Wraps','الراپ',[['Wrap escalope',40],['Wrap mixte',42]]],
+['Salades','السلطات',[['Salade avocat aux crevettes',39],['Salade fruits de mer',47],['Salade Mç Tabi3a',43],['Salade crudités',37],['Salade royale Mç Tabi3a',56],['Salade Mt royal',60],['Salade mexicaine au thon',34],['Salade mexicaine au poulet',37]]],
+['Jus','العصائر',[['Soussi au lait',22],['Soussi à l’orange',24],['Detox',24],['Sahara',24],['Avocat au lait',21],['Avocat à l’orange',23],['Avocat aux fruits secs',24],['Spécial Mç Tabi3a',25],['Jus d’orange',15],['Panaché',22],['Mojito',22],['Jus d’ananas',22]]]];
+// Extraits d'avis Google publics, relevés le 21 décembre 2026
+const AVIS=[
+['L’ambiance vous dépayse, l’accueil de l’equipe est encore plus chaleureux que ce que savent vous faire ressentir les bons marocains. Mais au delà de tout ça, le patron vous accueille comme sa famille.','Regis L.','novembre 2026'],
+['Pour le plat principal, nous avons tous les deux opté pour le filet de poulet sauce citron, accompagné de ses légumes et de riz. Une vraie merveille !','Patrick O.','octobre 2026'],
+['Nous avons goûté le SOUSSI qui nous a été offert, très doux et agréable […] Pâte à pizza et à Burger sont délicieuse et surtout fait maison !','Annabelle B.','novembre 2026'],
+['C’était tellement bon que j’y suis retourné trois jours plus tard, pour mon propre départ du Royaume-Uni !','Joseph R.','novembre 2026, traduit de l’anglais'],
+['L’équipe est d’une extrême gentillesse (les enfants ont beaucoup apprécié les bonbons). […] Un grand merci pour l’accueil, et le thé et les pâtisseries offertes.','Lucie G.','novembre 2026'],
+['Dernier petit repas au Maroc avant de prendre l’avion et dernière belle surprise. Je recommande chaleureusement.','Christophe C.','décembre 2026']];
+const TX={fr:{art:n=>n+(n>1?' articles':' article'),voir:'Voir la commande',j:['Dimanche','Lundi','Mardi','Mercredi','Jeudi','Vendredi','Samedi'],f:'Fermé',o:'Ouvert, jusqu’à minuit',t:'Fermé, ouvre à 08:00',d:'Fermé le mercredi, ouvre jeudi à 08:00',a:'Ajouter',r:'Retirer'},
+ar:{art:n=>n+' طلبات',voir:'شوف الطلب',j:['الأحد','الإثنين','الثلاثاء','الأربعاء','الخميس','الجمعة','السبت'],f:'مسدود',o:'محلول حتى لنص الليل',t:'مسدود، كيحل مع 08:00',d:'مسدود نهار الأربعاء، كيحل الخميس مع 08:00',a:'زيد',r:'نقص'}};
+const load=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}},save=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch{}};
+const PRIX={};CARTE.forEach(([c,,l])=>l.forEach(([n,a,b])=>{const m=c=='Pizzas'?'Pizza '+n:n;if(b){PRIX[m+' (S)']=a;PRIX[m+' (G)']=b}else PRIX[m]=a}));
+let L=load('mt-lang','fr')=='ar'?'ar':'fr',P=Object.fromEntries(Object.entries(load('mt-panier',{})||{}).filter(([k,q])=>PRIX[k]&&q>0));
+const fr=new Map([...document.querySelectorAll('[data-ar]')].map(e=>[e,e.textContent]));
+const btn=(k,t)=>`<button type="button" class="add ${t?'t':''} ${P[k]?'on':''}" data-k="${k}" data-t="${t||''}" aria-label="${TX[L].a} ${k}, ${PRIX[k]} dh">${t||''}${P[k]?(t?' × ':'')+P[k]:(t?'':'+')}</button>`;
+const dh=(n)=>`${n} <small>dh</small>`;
+
+function menu(){
+ $('chips').innerHTML=CARTE.map((c,i)=>`<a href="#c${i}">${L=='ar'?c[1]:c[0]}</a>`).join('');
+ $('menu').innerHTML=CARTE.map(([t,ar,l,g],i)=>`<section id="c${i}"><h3>${L=='ar'?ar:t}</h3>${g?`<p class="garn">${g[+(L=='ar')]}</p>`:''}${l.map(([n,a,b])=>b?`<div class="plat"><span class="n">${n}</span>${btn(`Pizza ${n} (S)`,`S ${a} dh`)}${btn(`Pizza ${n} (G)`,`G ${b} dh`)}</div>`:`<div class="plat"><span class="n">${n}</span><bdi class="p" dir="ltr">${dh(a)}</bdi>${btn(n)}</div>`).join('')}</section>`).join('');
+}
+function panier(){
+ save('mt-panier',P);
+ const k=Object.keys(P),n=k.reduce((s,x)=>s+P[x],0),t=k.reduce((s,x)=>s+P[x]*PRIX[x],0);
+ $('barre').hidden=!n;$('b-n').textContent=TX[L].art(n)+' · '+t+' dh';$('b-t').textContent=TX[L].voir;$('tot').textContent=t+' dh';
+ $('lignes').innerHTML=k.map(x=>`<div class="lg"><span><bdi>${x}</bdi></span><button type="button" class="add" data-k="${x}" data-d="-1" aria-label="${TX[L].r} ${x}">−</button><b>${P[x]}</b><button type="button" class="add" data-k="${x}" data-d="1" aria-label="${TX[L].a} ${x}">+</button><em>${P[x]*PRIX[x]} dh</em></div>`).join('');
+ document.querySelectorAll('#menu .add').forEach(b=>{const q=P[b.dataset.k],s=b.dataset.t;b.classList.toggle('on',!!q);b.textContent=s+(q?(s?' × ':'')+q:(s?'':'+'))});
+ const mode=document.querySelector('[name=mode]:checked').value,nom=$('nom').value.trim(),mot=$('mot').value.trim();
+ $('envoi').href='https://wa.me/'+TEL+'?text='+encodeURIComponent(['Bonjour Mç Tabia, je voudrais commander :','',...k.map(x=>`${P[x]} × ${x} : ${P[x]*PRIX[x]} dh`),'',`Total : ${t} dh`,mode,nom&&'Nom : '+nom,mot&&'Précision : '+mot].filter((x,i)=>x||i<k.length+3).join('\n'));
+ if(!n&&$('panier').open)$('panier').close();
+}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-k]');if(!b)return;const k=b.dataset.k,d=+(b.dataset.d||1);P[k]=(P[k]||0)+d;if(P[k]<1)delete P[k];panier();
+ if(b.dataset.d)[...document.querySelectorAll('#lignes .add')].find(x=>x.dataset.k==k&&x.dataset.d==b.dataset.d)?.focus()});
+$('barre').onclick=()=>$('panier').showModal();
+$('panier').onclick=e=>{if(e.target==$('panier'))$('panier').close()};
+$('panier').addEventListener('input',panier);
+$('panier').querySelector('form').addEventListener('keydown',e=>{if(e.key=='Enter'&&e.target.matches('.ch input'))e.preventDefault()});
+
+function lampe(x,h,s){return `<div style="inset-inline-start:${x}%"><svg width="${70*s}" height="${h+70}" viewBox="0 0 ${70} ${(h+70)/s}"><defs><linearGradient id="v"><stop stop-color="#4c6b1f"/><stop offset=".45" stop-color="#a9c957"/><stop offset="1" stop-color="#3e5a18"/></linearGradient><radialGradient id="l"><stop stop-color="#ffd98a" stop-opacity=".75"/><stop offset="1" stop-color="#ffd98a" stop-opacity="0"/></radialGradient></defs><g transform="translate(0 ${h/s-70})"><path d="M35 -300V6" stroke="#2b1a0e" stroke-width="5"/><circle cx="35" cy="86" r="34" fill="url(#l)"/><path d="M20 8h14v72q-7 5-14 0z" fill="url(#v)"/><path d="M36 2h14v64q-7 5-14 0z" fill="url(#v)"/><path d="M20 34h14M36 28h14M20 58h14M36 50h14" stroke="#33490f" stroke-width="2"/><ellipse cx="27" cy="80" rx="6" ry="2.6" fill="#fff0c4"/><ellipse cx="43" cy="66" rx="6" ry="2.6" fill="#fff0c4"/></g></svg></div>`}
+$('lampes').innerHTML=lampe(11,120,1.05)+lampe(36,80,.8)+lampe(58,108,.95)+lampe(80,72,.72);
+
+const pt=(a,r)=>[Math.sin(a)*r,-Math.cos(a)*r].map(v=>v.toFixed(1));
+$('horloge').innerHTML='<circle r="150" fill="#e8c06a"/><circle r="150" fill="#0f3d3f" opacity=".08"/>'+[...Array(12)].map((_,i)=>{const [x,y]=pt((i+1)*Math.PI/6,112);return `<g transform="translate(${x} ${y}) rotate(${i*47})"><ellipse cx="2" cy="4" rx="28" ry="25" fill="#9a7428" opacity=".5"/><ellipse rx="28" ry="25" fill="#4b2a14"/><ellipse rx="24.500" ry="21.500" fill="#d8a263"/><ellipse rx="18" ry="15" fill="none" stroke="#b97e42" stroke-width="1.500"/></g><text x="${x}" y="${+y+7}" text-anchor="middle" font-family="Yeseva One,serif" font-size="21" fill="#2b1608">${i+1}</text>`}).join('')+'<ellipse rx="34" ry="30" fill="#4b2a14"/><ellipse rx="30" ry="26" fill="#d8a263"/><ellipse rx="19" ry="16" fill="none" stroke="#b97e42" stroke-width="1.500"/><g stroke="#1a120c" stroke-linecap="round"><path id="hh" d="M0 8V-48" stroke-width="8"/><path id="hm" d="M0 12V-76" stroke-width="5"/></g><circle r="7" fill="#7d1522"/>';
+function heure(){
+ const p=Object.fromEntries(new Intl.DateTimeFormat('en-GB',{timeZone:'Africa/Casablanca',weekday:'short',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).formatToParts(new Date()).map(x=>[x.type,x.value]));
+ const j=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(p.weekday),h=+p.hour,m=+p.minute,T=TX[L],ok=j!=3&&h>=8;
+ $('hh').setAttribute('transform',`rotate(${h%12*30+m/2})`);$('hm').setAttribute('transform',`rotate(${m*6})`);
+ $('etat').className=ok?'ok':'';const s=ok?T.o:j==3?T.d:T.t;if($('etat').textContent!=s)$('etat').textContent=s;
+ $('jours').innerHTML=[1,2,3,4,5,6,0].map(d=>`<li class="${d==j?'auj':''}"><span>${T.j[d]}</span><bdi dir="${d==3?'auto':'ltr'}">${d==3?T.f:'08:00 – 00:00'}</bdi></li>`).join('');
+}
+setInterval(heure,15000);
+
+$('avis-l').innerHTML=AVIS.map(([t,n,d])=>`<blockquote><p>« ${t} »</p><cite>${n}<small>Avis Google, ${d}</small></cite></blockquote>`).join('');
+const va=s=>$('avis-l').scrollBy({left:s*420,behavior:'smooth'});
+$('av-p').onclick=()=>va(-1);$('av-n').onclick=()=>va(1);
+
+function langue(){
+ document.documentElement.lang=L;document.dir=L=='ar'?'rtl':'ltr';
+ fr.forEach((t,e)=>e.textContent=L=='ar'?e.dataset.ar:t);
+ $('lang').textContent=L=='ar'?'FR':'ع';$('lang').setAttribute('aria-label',L=='ar'?'Français':'العربية');
+ menu();panier();heure();
+}
+$('lang').onclick=()=>{L=L=='ar'?'fr':'ar';save('mt-lang',L);langue()};
+langue();
+}
+</script>
+</body>
+</html>
