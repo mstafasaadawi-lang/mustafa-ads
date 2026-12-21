@@ -9,9 +9,9 @@
 <!-- GOOGLE : cette ligne cache le site. La supprimer quand le patron a dit oui. -->
 <meta name="robots" content="noindex, nofollow, noimageindex">
 
-<!-- ADRESSE DU SITE : remplacer https://ADRESSE-DU-SITE sur les 2 lignes suivantes (aperçu WhatsApp). -->
-<meta property="og:url" content="https://ADRESSE-DU-SITE/">
-<meta property="og:image" content="https://ADRESSE-DU-SITE/img/apercu.jpg">
+<!-- ADRESSE DU SITE : à changer sur les 2 lignes suivantes si le site déménage (aperçu WhatsApp). -->
+<meta property="og:url" content="https://mustafasaadawi.com/mc-tabia/">
+<meta property="og:image" content="https://mustafasaadawi.com/mc-tabia/img/apercu.jpg">
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -22,129 +22,164 @@
 <meta property="og:description" content="La carte, les prix et la commande par WhatsApp.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#1a120c">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f3d3f'/%3E%3Cpath d='M18 16h28l-4 34H22z' fill='%23e0a03a'/%3E%3C/svg%3E">
-<link rel="preload" as="image" href="img/devanture.webp" fetchpriority="high">
+<link rel="icon" href="img/logo.svg" type="image/svg+xml">
+<link rel="preload" as="image" href="img/salle-900.webp" fetchpriority="high">
 <link rel="preload" as="font" type="font/woff2" href="fonts/YesevaOne-400.woff2" crossorigin>
 <style>
 @font-face {font-family: 'Montserrat';font-style: normal;font-weight: 500 700;font-display: swap;src: url(fonts/Montserrat-500_700.woff2) format('woff2');unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
 @font-face {font-family: 'Tajawal';font-style: normal;font-weight: 500;font-display: swap;src: url(fonts/Tajawal-500.woff2) format('woff2');unicode-range: U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1;}
 @font-face {font-family: 'Tajawal';font-style: normal;font-weight: 700;font-display: swap;src: url(fonts/Tajawal-700.woff2) format('woff2');unicode-range: U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1;}
 @font-face {font-family: 'Yeseva One';font-style: normal;font-weight: 400;font-display: swap;src: url(fonts/YesevaOne-400.woff2) format('woff2');unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
-/* Téléphone d'abord. Couleurs de la salle : velours pétrole, moutarde, bordeaux, bois. */
-:root{color-scheme:light;--velours:#0f3d3f;--velours2:#0a2c2e;--the:#e0a03a;--bordeaux:#7d1522;--bois:#1a120c;--platre:#f3f3f1;--encre:#1b1714;--titre:"Yeseva One",Georgia,serif;--texte:Montserrat,system-ui,sans-serif;--g:20px}
+/* Couleurs prises dans la salle : velours pétrole, coussins moutarde, chaises bordeaux, bois, bambou */
+:root{color-scheme:light;--velours:#0f3d3f;--velours2:#0a2c2e;--moutarde:#e0a03a;--bordeaux:#7d1522;--bois:#1a120c;--platre:#f3f3f1;--encre:#1b1714;--titre:"Yeseva One",Georgia,serif;--texte:Montserrat,system-ui,sans-serif;--g:max(5vw,18px)}
 html[lang=ar]{--titre:Tajawal,system-ui,sans-serif;--texte:Tajawal,system-ui,sans-serif}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:76px;-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--velours);color:var(--encre);font:500 17px/1.6 var(--texte);overflow-x:clip;padding-bottom:84px}
-html[lang=ar] body{font-size:19px}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--velours);color:var(--encre);font:500 16px/1.6 var(--texte);overflow-x:clip}
+html[lang=ar] body{font-size:18px}
+html[lang=ar] :is(h1,header .logo,.v-note){font-family:"Yeseva One",Georgia,serif}
 img,svg{display:block;max-width:100%}img{height:auto}
-h1,h2,h3{font-family:var(--titre);font-weight:400;line-height:1.1;margin:0;text-wrap:balance}
+h1,h2,h3{font-family:var(--titre);font-weight:400;line-height:1.08;margin:0;text-wrap:balance}
+h2{font-size:clamp(34px,5vw,52px)}
+p{margin:0}
+a{color:inherit}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--moutarde);outline-offset:3px}
+.in{max-width:1240px;margin:auto}
+.band{padding:clamp(56px,8vw,104px) var(--g);position:relative}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:10px 24px;border-radius:14px;border:2px solid transparent;background:var(--moutarde);color:#1b1208;font-weight:700;text-decoration:none;transition:transform .15s}
+.btn:active{transform:scale(.97)}
+.btn.line{background:none;border-color:currentColor;color:inherit}
+
+header{position:sticky;top:0;z-index:20;background:var(--bois);color:#fff}
+header .in{display:flex;align-items:center;gap:clamp(12px,2.4vw,30px);padding:9px var(--g);max-width:none}
+header .logo{display:flex;align-items:center;gap:11px;text-decoration:none;font:400 21px var(--titre);margin-inline-end:auto;white-space:nowrap}
+header img{width:46px;height:46px}
+nav{display:flex;gap:clamp(12px,2.2vw,28px)}
+nav a{text-decoration:none;font-weight:600;font-size:16px;padding:10px 0}
+nav a:hover{color:var(--moutarde)}
+#lang{background:none;border:1.5px solid #ffffff66;border-radius:11px;min-width:46px;height:44px;font:700 15px Tajawal,sans-serif}
+header .btn{min-height:44px;padding:6px 18px;font-size:16px;white-space:nowrap}
+
+/* Le plafond : lattes de bois, lampes en bambou */
+.lattes{height:22px;background:repeating-linear-gradient(90deg,#a8693a 0 13px,#7d4822 13px 15px,#120c08 15px 20px);border-bottom:5px solid #2b1a0e}
+.hero{position:relative;color:#fff;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.02fr);min-height:min(760px,calc(100svh - 90px));background:var(--velours);overflow:hidden}
+.hero .mots{padding:170px 40px 56px var(--g);align-self:end;position:relative;z-index:2}
+html[dir=rtl] .hero .mots{padding:170px var(--g) 56px 40px}
+.hero h1{font-size:clamp(60px,8vw,116px);line-height:.95;white-space:nowrap}
+.hero .mots>p{font-size:clamp(17px,1.5vw,20px);max-width:33ch;margin:20px 0 28px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.note{display:flex;align-items:center;gap:14px;margin-top:34px;text-decoration:none;width:fit-content}
+.note b{font:400 44px/1 var(--titre)}
+.note span{font-size:16px;line-height:1.4}
+.note i{font-style:normal;color:var(--moutarde);letter-spacing:2px;display:block}
+.photo{position:relative}
+.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 42%}
+.photo svg{position:absolute;inset-block:0;inset-inline-start:-1px;height:100%;width:90px;fill:var(--velours)}
+html[dir=rtl] .photo svg{transform:scaleX(-1)}
+.lampes{position:absolute;top:0;inset-inline-start:0;width:49%;height:190px;z-index:1;pointer-events:none}
+.lampes div{position:absolute;top:0;transform-origin:50% 0}
+
+
+
+.gouts{background:var(--moutarde);color:#231506}
+.gouts .in{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,44px);margin-top:36px}
+.gouts figure{margin:0}
+.gouts figure img,.gouts figure svg{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:44% 56% 52% 48%/54% 46% 54% 46%}
+.gouts figure:nth-child(2) img{border-radius:56% 44% 45% 55%/46% 55% 45% 54%}
+.gouts h3{font-size:27px;margin:20px 0 6px}
+
+#prop{background:var(--bois);color:#cfc4b8;text-align:center;font-size:14px;line-height:1;padding:9px 0 3px}#prop[hidden]{display:none}
 html[lang=ar] :is(h2,h3){font-weight:700}
-h2{font-size:36px}
-p{margin:0}a{color:inherit}
-:focus-visible{outline:3px solid #fff;outline-offset:3px;box-shadow:0 0 0 6px #1b1714}
-.in{max-width:1180px;margin:auto}
-.band{padding:64px var(--g)}
-
-.wa{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:58px;padding:10px 26px;border-radius:16px;background:#25d366;color:#04240f;font:700 18px/1.2 var(--texte);text-decoration:none}
-.wa:hover{background:#3be57a}.wa svg{width:26px;height:26px;flex:none}
-#barre{position:fixed;z-index:30;inset:auto 0 0;padding:12px var(--g) max(12px,env(safe-area-inset-bottom));background:var(--bois)}
-#barre .wa{width:100%}
-.pc{display:none}
-
-#prop{background:var(--bois);color:#cfc4b8;text-align:center;font-size:14px;line-height:1;padding:9px 0 3px}
-#prop[hidden]{display:none}
-header{position:sticky;top:0;z-index:20;background:var(--bois);color:#fff;border-bottom:4px solid #7d4822}
-header .in{display:flex;align-items:center;gap:26px;padding:8px var(--g);max-width:none}
-header .nom{font:400 24px var(--titre);text-decoration:none;margin-inline-end:auto;padding:6px 0;white-space:nowrap}
-#lang{background:none;color:#fff;border:1.5px solid #ffffff80;border-radius:12px;min-width:48px;height:46px;font:700 17px Tajawal,sans-serif;cursor:pointer}
-
-.hero{color:#fff;padding:0 0 34px}
-.vit{display:grid;grid-template-columns:minmax(0,1fr) 64%;gap:16px;align-items:end;padding-inline-start:var(--g)}
-.vit img{width:100%;aspect-ratio:318/468;object-fit:cover}
-/* la photo touche toujours le bord droit de l'écran */
-.dev{border-radius:46px 0 0 46px}
-html[dir=rtl] .dev{border-radius:0 46px 46px 0;}
-.hero .salle{display:none}
-.note{padding-bottom:18px;font-size:16px;line-height:1.35}
-.note b{display:block;font:400 50px/1 var(--titre);color:var(--the);margin-bottom:6px}
-.mots{padding:20px var(--g) 0}
-h1{font-size:clamp(56px,18vw,84px);line-height:1}
-.mots p{margin-top:8px;font-size:18px}
-.etat{display:inline-flex;align-items:center;gap:11px;font-weight:700}
-.etat::before{content:"";width:13px;height:13px;border-radius:50%;background:#ff7b86;flex:none}
-.etat.ok::before{background:#7ee06a}
-
 /* Le seul grand effet : le thé se verse au rythme du doigt */
 #the{height:270vh;position:relative;color:#fff;background:var(--velours)}
 .scene{position:sticky;top:0;height:100vh;overflow:hidden}
 .scene .t{position:absolute;inset:92px var(--g) auto;z-index:3;text-align:center}
 .scene .t p{margin-top:8px}
 .scene svg{position:absolute;left:50%;bottom:92px;translate:-50% 0;height:min(calc(100% - 270px),125vw);max-width:none;overflow:visible}
-#flot{position:absolute;left:0;top:0;width:10px;height:10px;border-radius:50%;background:var(--the);z-index:2;visibility:hidden}
+#flot{position:absolute;left:0;top:0;width:10px;height:10px;border-radius:50%;background:var(--moutarde);z-index:2;visibility:hidden}
 #fin{position:absolute;inset:0;display:grid;place-items:center;z-index:4;color:#231506;opacity:0;font:400 60px var(--titre);padding-bottom:84px;pointer-events:none}
 html[lang=ar] #fin{font-weight:700}
 
-.carte{background:var(--the);padding:0 0 64px}
-.feuille{background:var(--platre);border-radius:34px 34px 0 0;padding:40px var(--g) 48px;max-width:1180px;margin:auto}
-.dh{margin-top:6px}
-.vers{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 34px}
-.vers a{display:flex;align-items:center;min-height:46px;padding:6px 16px;border:1.5px solid var(--encre);border-radius:12px;font-weight:600;font-size:16px;text-decoration:none}
-.vers a:hover{background:var(--encre);color:#fff}
-#menu section{break-inside:avoid;padding-bottom:38px}
-#menu h3{display:inline-block;font-size:28px;color:#8f5a0a;border:2px solid var(--encre);border-radius:12px;padding:6px 16px 8px;margin-bottom:8px}
-.l{display:flex;align-items:baseline;gap:14px;padding:11px 0;border-bottom:1px solid #0000002b}
-.l span{flex:1;font-size:18px;line-height:1.35}
-.l b{font-size:18px;white-space:nowrap;min-width:52px;text-align:end}
-.l.tt{border:0;padding:4px 0 0}
-#menu .l{direction:ltr;text-align:left}
 
-.photos{color:#fff}
-.photos .gr{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:26px}
-.photos figure{margin:0}.photos img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:20px}
-.photos figure:first-child{grid-column:1/-1}
-.photos figcaption{font-size:16px;padding:8px 2px 6px;line-height:1.35}
+.carte{background-color:var(--platre);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120' fill='none' stroke='%23000' stroke-opacity='.055' stroke-width='2'%3E%3Cpath d='M60 12l14 34 34-14-14 34 0 0-14 34-34-14 14-34zM60 12L46 46 12 32l14 34-14 34 34-14 14 34 14-34 34 14-14-34 14-34'/%3E%3Cpath d='M0 0l26 66M120 0L94 66M0 120l46-34M120 120L74 86'/%3E%3C/svg%3E")}
+.coin{position:absolute;width:clamp(90px,14vw,190px);fill:var(--moutarde)}
+.coin.a{top:0;left:0}.coin.b{bottom:0;right:0;transform:rotate(180deg)}
+.carte .tete{position:relative;display:flex;flex-wrap:wrap;gap:12px 48px;align-items:end;justify-content:space-between;padding-top:clamp(10px,3vw,30px)}
+.carte .tete p{max-width:44ch}
+.chips{position:sticky;top:64px;z-index:9;display:flex;gap:9px;overflow-x:auto;padding:13px var(--g);margin:26px calc(var(--g)*-1) 30px;background:#f3f3f1f2;border-block:1px solid #0002;scrollbar-width:none}
+.chips a{flex:none;text-decoration:none;font-weight:600;font-size:16px;padding:9px 16px;border-radius:11px;border:1.5px solid var(--encre);min-height:44px}
+.chips a:hover,.chips a.on{background:var(--encre);color:#fff}
+#menu{columns:2;column-gap:clamp(32px,6vw,90px);position:relative}
+#menu section{break-inside:avoid;padding-bottom:44px;scroll-margin-top:150px}
+#menu h3{display:inline-block;font-size:30px;color:#a96c10;border:2px solid var(--encre);border-radius:12px;padding:7px 18px 9px;margin-bottom:12px;background:#fff8}
+.plat{display:flex;align-items:center;gap:12px;min-height:54px;padding:4px 0;border-bottom:1px solid #0000001f}
+.plat .n{flex:1;font:400 20px/1.25 var(--titre)}
+html[lang=ar] #menu .plat .n{font-family:"Yeseva One",serif;direction:ltr;text-align:right}
+.plat .p{font-weight:700;white-space:nowrap}.plat small{font-weight:600;font-size:16px}
+.add{width:44px;height:44px;flex:none;border-radius:12px;border:1.5px solid var(--encre);background:#fff;font:700 21px/1 Montserrat,sans-serif;display:grid;place-items:center}
+.add:hover{background:var(--moutarde)}
+.add.on{background:var(--velours);color:#fff;border-color:var(--velours);font-size:16px}
+.add.t{width:auto;padding:0 10px;font-size:16px;white-space:nowrap}
+.garn{padding-top:12px}
+
+.salle{color:#fff}
+.salle .in{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:16px}
+.salle .t{grid-column:1/6;align-self:center;padding-inline-end:20px}
+.salle .t p{margin-top:18px;max-width:42ch}
+.salle img{width:100%;height:100%;object-fit:cover;border-radius:22px}
+.salle .g1{grid-column:6/9;height:440px}.salle .g2{grid-column:9/13;height:440px}.salle .g3{grid-column:1/5;height:320px}.salle .g4{grid-column:5/9;height:320px}.salle .g5{grid-column:9/13;height:320px}
 
 .avis{background:var(--bordeaux);color:#fff}
-.avis .g{margin-top:10px}
-#liste{margin-top:28px;display:grid;gap:14px}
-#liste blockquote{margin:0;background:#5d0d18;border-radius:20px;padding:22px;break-inside:avoid;direction:ltr;text-align:left;font-family:Montserrat,sans-serif;font-size:17px}
-#liste p{white-space:pre-line}
-#liste cite{display:block;font-style:normal;font-weight:700;margin-top:12px}
-#liste cite span{font-weight:500;color:#f3d4d7}
-.lien{display:inline-block;padding:12px 0;text-underline-offset:4px}
+.avis .tete{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:20px 40px}
+.avis .big{margin-top:22px;display:flex;align-items:center;gap:18px}
+.avis .big b{font:400 clamp(76px,10vw,128px)/.9 var(--titre);color:var(--moutarde)}
+#avis-l{display:grid;grid-auto-flow:column;grid-auto-columns:min(400px,84%);gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;margin:38px calc(var(--g)*-1) 0;padding:0 var(--g) 10px;scroll-padding:var(--g);scrollbar-color:var(--moutarde) transparent}
+#avis-l blockquote{scroll-snap-align:start;margin:0;background:#5d0d18;border-radius:22px;padding:28px;display:flex;flex-direction:column;gap:18px;direction:ltr;text-align:left;font-family:Montserrat,sans-serif;font-size:16px}
+#avis-l p{flex:1}
+#avis-l cite{font-style:normal;font-weight:700}
+#avis-l cite small{display:block;font-weight:500;font-size:16px;color:#f1cfd2}
+.fl{display:flex;gap:10px;direction:ltr}.fl button{width:48px;height:48px;border-radius:13px;border:2px solid #fff;background:none;font-size:20px}
+.fl button:hover{background:#fff;color:var(--bordeaux)}
 
 .venir{background:var(--velours2);color:#fff}
-.venir .etat{font-size:20px;margin:14px 0 20px}
-.venir ul{list-style:none;margin:0;padding:0}
-.venir li{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid #ffffff30}
-.venir li.auj{color:#f3bd62;font-weight:700}
-.venir .adr{margin-top:26px}
-.venir .wa{margin-top:20px}
+.venir .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(30px,6vw,90px);align-items:center}
+#horloge{width:100%;max-width:480px;margin:auto}
+#etat{display:flex;align-items:center;gap:12px;font-size:19px;font-weight:700;margin:16px 0 26px}
+#etat::before{content:"";width:14px;height:14px;border-radius:50%;background:#d8515f}
+#etat.ok::before{background:#8ed15a;box-shadow:0 0 0 6px #8ed15a33}
+.jours{list-style:none;margin:0 0 26px;padding:0}
+.jours li{display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px solid #ffffff26}
+.jours li.auj{color:var(--moutarde);font-weight:700}
+.jours bdi{font-variant-numeric:tabular-nums}
+.venir address{font-style:normal;margin-bottom:24px}
+.venir address a{font:400 34px/1.3 var(--titre);text-decoration:none}
 
-@media(max-width:359px){body{font-size:16px}.wa{padding:10px 14px;font-size:17px}h2{font-size:32px}#menu h3{font-size:25px}}
-@media(max-width:899px){.venir .wa{display:none}}
+footer{background:var(--bois);color:#d9cfc6;padding:34px var(--g) 110px;font-size:16px}
+footer .in{display:flex;flex-wrap:wrap;gap:16px 40px;align-items:center;justify-content:space-between}
+footer img{width:64px}
 
-/* PC */
-@media(min-width:900px){
- :root{--g:max(5vw,40px)}
- body{padding-bottom:0}
- h2{font-size:50px}
- .band{padding-block:96px}
- #barre{display:none}
- .pc{display:flex;gap:28px}.pc a{text-decoration:none;font-weight:600;font-size:16px;padding:10px 0}.pc a:hover{text-decoration:underline;text-underline-offset:6px}
- header .wa{display:inline-flex!important;min-height:46px;font-size:16px;padding:6px 18px;border-radius:12px}
- .hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.12fr);align-items:center;gap:30px;min-height:min(700px,calc(100vh - 100px));padding:40px 0}
- .mots{order:-1;padding:0;padding-inline-start:var(--g)}
- h1{font-size:clamp(84px,8.6vw,128px)}
- .mots>p{font-size:21px}
- .mots .wa{display:inline-flex!important;margin-top:28px}
- .vit{grid-template-columns:minmax(0,350px) minmax(0,1fr);gap:20px;padding:0;align-items:end}
- .vit .dev{order:-1;border-radius:46px 0 0 46px}
- html[dir=rtl] .vit .dev{border-radius:0 46px 46px 0}
-  .hero .vit .salle{display:block;height:400px;aspect-ratio:auto;border-radius:18px}
- .note{order:2;grid-column:1/-1;display:flex;align-items:center;gap:14px;padding:0}
- .note b{margin:0;font-size:44px}
+#barre{position:fixed;z-index:30;inset-inline:16px;bottom:max(16px,env(safe-area-inset-bottom));max-width:520px;margin:auto;display:flex;justify-content:space-between;align-items:center;min-height:60px;padding:8px 22px;border:0;border-radius:18px;background:var(--moutarde);color:#1b1208;font-weight:700;box-shadow:0 10px 34px #0007}
+#barre.vide{justify-content:center;background:#25d366;color:#04240f}
+dialog{border:0;padding:0;color:var(--encre);background:var(--platre);width:min(520px,100%);max-width:none;margin:auto auto 0;border-radius:26px 26px 0 0;max-height:90dvh}
+dialog::backdrop{background:#0a1a1bcc}
+dialog form{padding:26px 24px max(24px,env(safe-area-inset-bottom))}
+dialog .h{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px}
+dialog h2{font-size:32px}
+.lg{display:flex;align-items:center;gap:8px;padding:7px 0;border-bottom:1px solid #0002}
+.lg span{flex:1}.lg b{min-width:24px;text-align:center}.lg em{font-style:normal;font-weight:700;min-width:66px;text-align:end}
+.total{display:flex;justify-content:space-between;font:400 26px var(--titre);padding:16px 0}
+.mode{display:flex;gap:10px;border:0;padding:0;margin:0 0 14px}
+.mode label{flex:1;text-align:center;border:1.5px solid var(--encre);border-radius:12px;padding:10px;font-weight:600}
+.mode label:has(:checked){background:var(--velours);color:#fff}
+.mode label:has(:focus-visible){outline:3px solid var(--moutarde)}
+.mode input{position:absolute;opacity:0}
+.ch{display:block;font-weight:600;font-size:16px;margin-bottom:12px}
+.ch input{display:block;width:100%;min-height:48px;font:500 16px var(--texte);border:1.5px solid #0006;border-radius:12px;padding:8px 14px;background:#fff;margin-top:4px}
+dialog .btn{width:100%;margin-top:6px}
+dialog .aide{font-size:16px;margin-top:12px;text-align:center}
+
+@media(min-width:901px){
  #the{height:300vh}
  .scene .t{inset:0 auto 0 var(--g);width:38%;text-align:start;display:flex;flex-direction:column;justify-content:center}
  html[dir=rtl] .scene .t{inset:0 var(--g) 0 auto}
@@ -152,36 +187,64 @@ html[lang=ar] #fin{font-weight:700}
  .scene svg{left:68%;bottom:6vh;height:78vh}
  html[dir=rtl] .scene svg{left:32%}
  #fin{font-size:110px;padding:0}
- .feuille{padding:64px 64px 56px;border-radius:44px}
- #menu{columns:2;column-gap:70px}
- .photos .gr{grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
- .photos figure:first-child{grid-column:span 2;grid-row:span 2}
- #liste{display:block;columns:3;column-gap:18px}#liste blockquote{margin-bottom:18px}
- .venir .in{display:grid;grid-template-columns:1fr 1fr;gap:90px;align-items:start}
- .venir .adr{margin-top:0}
+ #barre.vide{display:none}
 }
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}#the{height:auto}}
+@media(max-width:900px){body{padding-bottom:0}
+ nav{display:none}
+ .hero{grid-template-columns:minmax(0,1fr);min-height:0}
+ .photo{height:min(92vw,440px);grid-row:1}
+ .photo svg{display:none}
+ .photo::after{content:"";position:absolute;inset:auto 0 0;height:90px;background:linear-gradient(transparent,var(--velours))}
+ .hero .mots,html[dir=rtl] .hero .mots{padding:6px var(--g) 48px}
+ .lampes{display:none}
+ .salle .t{grid-column:1/-1;padding:0 0 16px}
+ .salle .in img{grid-column:span 6;height:46vw}.salle .in .g1{grid-column:1/-1;height:80vw}
+ .venir .in{grid-template-columns:minmax(0,1fr)}
+}
+@media(max-width:760px){
+ #menu{columns:1}
+ .gouts .in{grid-template-columns:minmax(0,1fr)}
+ .gouts figure{display:grid;grid-template-columns:116px minmax(0,1fr);gap:0 18px;align-items:center}
+ .gouts figure h3{margin:0 0 4px}
+ header .btn .l{display:none}header .btn{padding:6px 12px}header .in{gap:10px}
+}
+@media(prefers-reduced-motion:reduce){#the{height:auto}*{animation:none!important;scroll-behavior:auto!important;transition:none!important}}
 </style>
 </head>
 <body>
 <div id="prop" hidden data-ar="اقتراح">Proposition</div>
 <header><div class="in">
- <a class="nom" href="#haut"><bdi>Mç Tabia</bdi></a>
- <nav class="pc"><a href="#carte" data-ar="المينيو">La carte</a><a href="#photos" data-ar="التصاور">Photos</a><a href="#avis" data-ar="الآراء">Avis</a><a href="#venir" data-ar="الأوقات">Horaires</a></nav>
- <button id="lang" type="button"></button>
- <a class="wa" style="display:none"><span data-ar="طلب فواتساب">Commander sur WhatsApp</span></a>
+ <a class="logo" href="#haut"><img src="img/logo.svg" alt="">Mç Tabia</a>
+ <nav>
+  <a href="#carte" data-ar="المينيو">La carte</a><a href="#salle" data-ar="القاعة">La salle</a><a href="#avis" data-ar="آراء الزبناء">Avis</a><a href="#venir" data-ar="الموقع والأوقات">Venir</a>
+ </nav>
+ <button id="lang" type="button" aria-label="العربية">ع</button>
+ <a class="btn" href="#venir" data-tel><span class="l" data-ar="عيّط">Appeler</span><bdi dir="ltr" class="v-tel"></bdi></a>
 </div></header>
 <main id="haut">
+<div class="lattes"></div>
 <section class="hero">
- <div class="vit">
-  <div class="note"><b class="v-note"></b><span class="v-nb"></span></div>
-  <img class="dev" src="img/devanture.webp" width="636" height="936" fetchpriority="high" alt="La devanture de Mç Tabia, le soir">
-  <img class="salle" src="img/salle-480.webp" loading="lazy" width="480" height="577" alt="La salle de Mç Tabia">
+ <div class="lampes" id="lampes" aria-hidden="true"></div>
+ <div class="mots">
+  <h1><bdi>Mç Tabia</bdi></h1>
+  <p data-ar="مطعم عائلي فأيت ملول: كوردون بلو ديال الدار، باستيتشيو، بيتزا وعصائر طبيعية.">Restaurant familial à Aït Melloul. Cordon bleu maison, pasticcio, pizzas et jus de fruits frais.</p>
+  <div class="cta">
+   <a class="btn" href="#carte" data-ar="شوف المينيو وطلب">Voir la carte et commander</a>
+   <a class="btn line" href="https://www.google.com/maps/dir/?api=1&destination=30.3380704,-9.502693" data-ar="الطريق">Itinéraire</a>
+  </div>
+  <a class="note" href="#avis"><b class="v-note"></b><span><i aria-hidden="true">★★★★★</i><span data-ar="500 رأي فـ Google">500 avis sur Google</span></span></a>
  </div>
- <div class="mots"><h1><bdi>Mç Tabia</bdi></h1>
-  <p data-ar="مطعم عائلي فأيت ملول">Restaurant familial à Aït Melloul</p>
-  <p class="etat"></p><br>
-  <a class="wa" style="display:none"><span data-ar="طلب فواتساب">Commander sur WhatsApp</span></a></div>
+ <div class="photo"><img src="img/salle-900.webp" fetchpriority="high" alt="La salle de Mç Tabia : plafond en lattes de bois, lampes en bambou, banquettes en velours et coussins moutarde">
+  <svg viewBox="0 0 90 760" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0H62C40 70 84 120 70 200S14 300 34 390 88 490 62 580 20 680 48 760H0Z"/></svg></div>
+</section>
+
+<section class="band gouts">
+ <div class="in" style="display:block;margin-top:0"><h2 data-ar="داكشي اللي كينصحو بيه الزبناء">Ce que les clients recommandent</h2></div>
+ <div class="in">
+  <figure><img src="img/cordon-bleu-900.webp" loading="lazy" srcset="img/cordon-bleu-480.webp 480w, img/cordon-bleu-900.webp 900w" sizes="(max-width:900px) 48vw, 32vw" alt="Cordon bleu en bouchées panées, sauce verte aux herbes et purée"><figcaption><h3 data-ar="كوردون بلو ديال الدار">Le cordon bleu maison</h3><p data-ar="58 درهم، ولا نسخة Tabi3a بـ 68 درهم، مع القرنيش اللي بغيتي.">58 dh, ou 68 dh en version Tabi3a, avec l’accompagnement de votre choix.</p></figcaption></figure>
+  <figure><img src="img/jus-900.webp" loading="lazy" srcset="img/jus-480.webp 480w, img/jus-900.webp 900w" sizes="(max-width:900px) 48vw, 32vw" alt="Un jus frais et un mojito aux fruits rouges servis avec des olives"><figcaption><h3 data-ar="العصائر الطبيعية">Les jus frais</h3><p data-ar="السوسي بالحليب 22 درهم، بالليمون 24 درهم، وعشرة ديال النكهات خرين.">Le Soussi au lait à 22 dh, à l’orange à 24 dh, et dix autres recettes.</p></figcaption></figure>
+  <figure><img src="img/the-900.webp" loading="lazy" srcset="img/the-480.webp 480w, img/the-900.webp 900w" sizes="(max-width:900px) 48vw, 32vw" alt="Thé versé de haut, menthe fraîche et pain maison"><figcaption><h3 data-ar="أتاي والحلويات">Le thé et les pâtisseries</h3><p data-ar="غالبا كيتقدمو هدية فاللخر ديال الماكلة. خلي ليهم شي بلاصة.">Souvent offerts en fin de repas. Gardez un peu de place.</p></figcaption></figure>
+ </div>
 </section>
 
 <section id="the"><div class="scene">
@@ -210,38 +273,97 @@ html[lang=ar] #fin{font-weight:700}
  <div id="flot"></div><div id="fin" aria-hidden="true" data-ar="المينيو">La carte</div>
 </div></section>
 
-<section class="carte" id="carte"><div class="feuille">
- <h2 data-ar="المينيو">La carte</h2><p class="dh" data-ar="الأثمنة بالدرهم">Prix en dirhams</p>
- <div class="vers" id="vers"></div><div id="menu"></div>
+<section class="band carte" id="carte">
+ <svg class="coin a" viewBox="0 0 190 130" aria-hidden="true"><path d="M0 0H190C166 6 170 36 166 62 158 106 112 116 80 108 44 100 14 100 0 130Z"/></svg>
+ <svg class="coin b" viewBox="0 0 190 130" aria-hidden="true"><path d="M0 0H190C166 6 170 36 166 62 158 106 112 116 80 108 44 100 14 100 0 130Z"/></svg>
+ <div class="in">
+  <div class="tete"><h2 data-ar="المينيو">La carte</h2><p data-ar="كليكي على + باش توجد الطلب ديالك، ومن بعد صيفطو لينا فواتساب.">Touchez + pour préparer votre commande, puis envoyez-la au restaurant par WhatsApp.</p></div>
+  <div class="chips" id="chips"></div>
+  <div id="menu"></div>
+ </div>
+</section>
+
+<section class="band salle" id="salle"><div class="in">
+ <div class="t"><h2 data-ar="خشب، بامبو وقطيفة">Du bois, du bambou et du velours</h2><p data-ar="طبيعة هي السمية ديال الدار وحتى الديكور ديالها: طبالي ديال الخشب، لامبات ديال البامبو، وماگانة مصاوبة من طراف الجدوع. قاعة هادية للعائلة والصحاب، وتيراس للبرا.">Tabi3a veut dire nature, et la maison la prend au mot : tables en bois brut, lampes en bambou, horloge en rondins. Une salle calme pour la famille et les amis, une terrasse pour le soir.</p></div>
+ <img class="g1" src="img/devanture.webp" loading="lazy" alt="La devanture de Mç Tabia, le soir" style="object-position:50% 0">
+ <img class="g2" src="img/terrasse-900.webp" loading="lazy" srcset="img/terrasse-480.webp 480w, img/terrasse-900.webp 900w" sizes="(max-width:900px) 48vw, 32vw" alt="Table en bois côté rue, plantes vertes et jus soussi">
+ <img class="g3" src="img/pasticcio-900.webp" loading="lazy" srcset="img/pasticcio-480.webp 480w, img/pasticcio-900.webp 900w" sizes="(max-width:900px) 48vw, 32vw" alt="Pasticcio gratiné dans son bol en terre">
+ <img class="g4" src="img/pizza-900.webp" loading="lazy" srcset="img/pizza-480.webp 480w, img/pizza-900.webp 900w" sizes="(max-width:900px) 48vw, 32vw" alt="Pizza au fromage et aux olives">
+ <img class="g5" src="img/burger-900.webp" loading="lazy" srcset="img/burger-480.webp 480w, img/burger-900.webp 900w" sizes="(max-width:900px) 48vw, 32vw" alt="Burger au pain maison et frites sur planche en bois">
 </div></section>
 
-<section class="band photos" id="photos"><div class="in"><h2 data-ar="من الطبالي ديالنا">Sur les tables</h2><div class="gr" id="gr"></div></div></section>
-
-<section class="band avis" id="avis"><div class="in"><h2 data-ar="آراء Google">Les avis Google</h2><p class="g v-tout"></p><div id="liste"></div><a class="lien" id="tous" data-ar="كاع الآراء فـ Google">Tous les avis sur Google</a></div></section>
+<section class="band avis" id="avis"><div class="in">
+ <div class="tete"><div><h2 data-ar="شنو كيقولو الزبناء">Ce qu’ils en disent</h2><div class="big"><b class="v-note"></b><span data-ar="على 5، من 500 رأي فـ Google">sur 5, d’après 500 avis Google</span></div></div>
+ <div class="fl"><button type="button" id="av-p" aria-label="Avis précédents">←</button><button type="button" id="av-n" aria-label="Avis suivants">→</button></div></div>
+ <div id="avis-l" tabindex="0" aria-label="Avis clients"></div>
+ <p style="margin-top:26px"><a href="https://www.google.com/maps/search/?api=1&query=M%C3%A7%20Tabia&query_place_id=ChIJ6YdP7VvHsw0RFom_9QDYi1g" data-ar="شوف كاع الآراء ولا كتب رأيك فـ Google">Lire tous les avis ou laisser le vôtre sur Google</a></p>
+</div></section>
 
 <section class="band venir" id="venir"><div class="in">
- <div><h2 data-ar="الأوقات">Horaires</h2><p class="etat"></p><ul id="jours"></ul></div>
- <div class="adr"><h2 data-ar="العنوان">Adresse</h2><p style="margin-top:14px"><bdi id="adr"></bdi></p><p><a class="lien" id="iti" data-ar="الطريق فـ Google Maps">Itinéraire sur Google Maps</a></p><p><span data-ar="التيليفون:">Téléphone :</span> <a class="lien" id="tel"></a></p>
- <a class="wa"><span data-ar="طلب فواتساب">Commander sur WhatsApp</span></a></div>
+ <svg id="horloge" viewBox="-160 -160 320 320" role="img" aria-label="Horloge en rondins de bois à l’heure d’Aït Melloul"></svg>
+ <div><h2 data-ar="مرحبا بيكم">Passez nous voir</h2><p id="etat" role="status"></p>
+  <ul class="jours" id="jours"></ul>
+  <address><a href="#venir" data-tel><bdi dir="ltr" class="v-tel"></bdi></a><br><bdi id="adr"></bdi></address>
+  <div class="cta"><a class="btn" href="https://www.google.com/maps/dir/?api=1&destination=30.3380704,-9.502693" data-ar="الطريق فـ Google Maps">Itinéraire Google Maps</a><a class="btn line" href="#venir" data-tel data-ar="حجز طابلة">Réserver par téléphone</a></div></div>
 </div></section>
 </main>
-<div id="barre"><a class="wa"><span data-ar="طلب فواتساب">Commander sur WhatsApp</span></a></div>
-<noscript><p style="background:#fff;padding:20px">Activez JavaScript pour voir la carte et les prix.</p></noscript>
+<footer><div class="in"><img src="img/logo.svg" alt="Mç Tabia"><span data-ar="مطعم عائلي، أيت ملول">Restaurant familial, Aït Melloul</span><span data-ar="الأثمنة بالدرهم، قابلة للتغيير">Prix en dirhams, susceptibles de changer</span></div></footer>
+
+<button id="barre" type="button"><span id="b-n"></span><span id="b-t"></span></button>
+<dialog id="panier" aria-labelledby="p-t"><form method="dialog">
+ <div class="h"><h2 id="p-t" data-ar="الطلب ديالك">Votre commande</h2><button class="add" value="x" aria-label="Fermer">×</button></div>
+ <div id="lignes"></div><div class="total"><span data-ar="المجموع">Total</span><bdi id="tot"></bdi></div>
+ <fieldset class="mode"><label><input type="radio" name="mode" id="m-place" value="Sur place" checked><span data-ar="فالمطعم">Sur place</span></label><label><input type="radio" name="mode" id="m-emp" value="À emporter"><span data-ar="نديها معايا">À emporter</span></label></fieldset>
+ <label class="ch"><span data-ar="السمية">Votre nom</span><input id="nom" autocomplete="name"></label>
+ <label class="ch"><span data-ar="الوقت ولا ملاحظة (القرنيش، بلا بصلة...)">Heure ou précision (accompagnement, sans oignon…)</span><input id="mot"></label>
+ <a class="btn" id="envoi" data-ar="صيفط فواتساب">Envoyer par WhatsApp</a>
+ <p class="aide" data-ar="الطلب كيتأكد غير من بعد ما يجاوبك المطعم.">La commande est confirmée quand le restaurant vous répond.</p>
+</form></dialog>
 
 <script src="reglages.js"></script>
 <script>
 {
-const R=REGLAGES,$=i=>document.getElementById(i),A=(s,f)=>document.querySelectorAll(s).forEach(f);
-const J=['dimanche','lundi','mardi','mercredi','jeudi','vendredi','samedi'];
-const T={fr:{j:['Dimanche','Lundi','Mardi','Mercredi','Jeudi','Vendredi','Samedi'],o:h=>'Ouvert, ferme à '+h,f:'Fermé',r:(j,h)=>`Fermé, ouvre ${j} à ${h}`,auj:'aujourd’hui',dem:'demain',nb:n=>n+' avis Google',tout:(x,n)=>`${x} sur 5, ${n} avis`},
-ar:{j:['الأحد','الإثنين','الثلاثاء','الأربعاء','الخميس','الجمعة','السبت'],o:h=>'محلول، كيسد مع '+h,f:'مسدود',r:(j,h)=>`مسدود، كيحل ${j} مع ${h}`,auj:'اليوم',dem:'غدا',nb:n=>n+' رأي فـ Google',tout:(x,n)=>`${x} على 5، ${n} رأي`}};
-const PH=[['cordon-bleu','Cordon bleu','كوردون بلو'],['jus','Jus frais','عصائر'],['pasticcio','Pasticcio','باستيتشيو'],['pizza','Pizza','بيتزا'],['the','Thé à la menthe','أتاي بالنعناع']];
-let L='fr';try{if(localStorage.getItem('mt-l')=='ar')L='ar'}catch{}
-const txt=[...document.querySelectorAll('[data-ar]')].map(e=>[e,e.textContent]);
-const ICO='<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.600 15L2 22l5.100-1.300A10 10 0 1 0 12 2zm0 18.200c-1.500 0-3-.4-4.200-1.200l-.3-.2-3 .8.8-2.900-.2-.3A8.200 8.200 0 1 1 12 20.200zm4.500-6.100c-.2-.1-1.500-.7-1.700-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-1.500-.7-2.400-1.300-3.400-3-.3-.4.300-.4.700-1.300.1-.2 0-.3 0-.5l-.8-1.800c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.300-.2.300-.9.900-.9 2.200s1 2.600 1.100 2.700c.1.200 1.900 2.900 4.600 4.100 1.700.7 2.400.8 3.200.7.500-.1 1.500-.6 1.700-1.200.2-.6.2-1.100.2-1.200-.1-.2-.3-.2-.500-.300z"/></svg>';
-A('.wa',e=>e.insertAdjacentHTML('afterbegin',ICO));
-$('prop').hidden=!R.proposition;
+const R=REGLAGES,TEL=R.whatsapp, $=i=>document.getElementById(i);
+const CARTE=R.carte.map(c=>[c.titre,c.ar,c.plats,c.texte&&[c.texte,c.texte]]);
+$('prop').hidden=!R.proposition;document.querySelectorAll('.v-tel').forEach(e=>e.textContent=R.telephone);document.querySelectorAll('[data-tel]').forEach(e=>e.href='tel:+'+TEL);$('adr').textContent=R.adresse;document.querySelectorAll('.v-note').forEach(e=>e.textContent=R.note);
+const TX={fr:{art:n=>n+(n>1?' articles':' article'),voir:'Voir la commande',j:['Dimanche','Lundi','Mardi','Mercredi','Jeudi','Vendredi','Samedi'],f:'Fermé',o:'Ouvert, jusqu’à minuit',t:'Fermé, ouvre à 08:00',d:'Fermé le mercredi, ouvre jeudi à 08:00',a:'Ajouter',r:'Retirer'},
+ar:{art:n=>n+' طلبات',voir:'شوف الطلب',j:['الأحد','الإثنين','الثلاثاء','الأربعاء','الخميس','الجمعة','السبت'],f:'مسدود',o:'محلول حتى لنص الليل',t:'مسدود، كيحل مع 08:00',d:'مسدود نهار الأربعاء، كيحل الخميس مع 08:00',a:'زيد',r:'نقص'}};
+const load=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}},save=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch{}};
+const PRIX={};CARTE.forEach(([c,,l])=>l.forEach(([n,a,b])=>{const m=c=='Pizzas'?'Pizza '+n:n;if(b){PRIX[m+' (S)']=a;PRIX[m+' (G)']=b}else PRIX[m]=a}));
+let L=load('mt-lang','fr')=='ar'?'ar':'fr',P=Object.fromEntries(Object.entries(load('mt-panier',{})||{}).filter(([k,q])=>PRIX[k]&&q>0));
+const fr=new Map([...document.querySelectorAll('[data-ar]')].map(e=>[e,e.textContent]));
+const btn=(k,t)=>`<button type="button" class="add ${t?'t':''} ${P[k]?'on':''}" data-k="${k}" data-t="${t||''}" aria-label="${TX[L].a} ${k}, ${PRIX[k]} dh">${t||''}${P[k]?(t?' × ':'')+P[k]:(t?'':'+')}</button>`;
+const dh=(n)=>`${n} <small>dh</small>`;
 
+function menu(){
+ $('chips').innerHTML=CARTE.map((c,i)=>`<a href="#c${i}">${L=='ar'?c[1]:c[0]}</a>`).join('');
+ $('menu').innerHTML=CARTE.map(([t,ar,l,g],i)=>`<section id="c${i}"><h3>${L=='ar'?ar:t}</h3>${g?`<p class="garn">${g[+(L=='ar')]}</p>`:''}${l.map(([n,a,b])=>b?`<div class="plat"><span class="n">${n}</span>${btn(`Pizza ${n} (S)`,`S ${a} dh`)}${btn(`Pizza ${n} (G)`,`G ${b} dh`)}</div>`:`<div class="plat"><span class="n">${n}</span><bdi class="p" dir="ltr">${dh(a)}</bdi>${btn(n)}</div>`).join('')}</section>`).join('');
+}
+function panier(){
+ save('mt-panier',P);
+ const k=Object.keys(P),n=k.reduce((s,x)=>s+P[x],0),t=k.reduce((s,x)=>s+P[x]*PRIX[x],0);
+ $('barre').classList.toggle('vide',!n);$('b-n').textContent=n?TX[L].art(n)+' · '+t+' dh':L=='ar'?'طلب فواتساب':'Commander sur WhatsApp';$('b-t').textContent=n?TX[L].voir:'';$('tot').textContent=t+' dh';
+ $('lignes').innerHTML=k.map(x=>`<div class="lg"><span><bdi>${x}</bdi></span><button type="button" class="add" data-k="${x}" data-d="-1" aria-label="${TX[L].r} ${x}">−</button><b>${P[x]}</b><button type="button" class="add" data-k="${x}" data-d="1" aria-label="${TX[L].a} ${x}">+</button><em>${P[x]*PRIX[x]} dh</em></div>`).join('');
+ document.querySelectorAll('#menu .add').forEach(b=>{const q=P[b.dataset.k],s=b.dataset.t;b.classList.toggle('on',!!q);b.textContent=s+(q?(s?' × ':'')+q:(s?'':'+'))});
+ const mode=document.querySelector('[name=mode]:checked').value,nom=$('nom').value.trim(),mot=$('mot').value.trim();
+ $('envoi').href='https://wa.me/'+TEL+'?text='+encodeURIComponent(['Bonjour Mç Tabia, je voudrais commander :','',...k.map(x=>`${P[x]} × ${x} : ${P[x]*PRIX[x]} dh`),'',`Total : ${t} dh`,mode,nom&&'Nom : '+nom,mot&&'Précision : '+mot].filter((x,i)=>x||i<k.length+3).join('\n'));
+ if(!n&&$('panier').open)$('panier').close();
+}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-k]');if(!b)return;const k=b.dataset.k,d=+(b.dataset.d||1);P[k]=(P[k]||0)+d;if(P[k]<1)delete P[k];panier();
+ if(b.dataset.d)[...document.querySelectorAll('#lignes .add')].find(x=>x.dataset.k==k&&x.dataset.d==b.dataset.d)?.focus()});
+$('barre').onclick=()=>{if(Object.keys(P).length)$('panier').showModal();else location.href='https://wa.me/'+TEL+'?text='+encodeURIComponent(L=='ar'?R.messageAr:R.message)};
+$('panier').onclick=e=>{if(e.target==$('panier'))$('panier').close()};
+$('panier').addEventListener('input',panier);
+$('panier').querySelector('form').addEventListener('keydown',e=>{if(e.key=='Enter'&&e.target.matches('.ch input'))e.preventDefault()});
+
+function lampe(x,h,s){return `<div style="inset-inline-start:${x}%"><svg width="${70*s}" height="${h+70}" viewBox="0 0 ${70} ${(h+70)/s}"><defs><linearGradient id="v"><stop stop-color="#4c6b1f"/><stop offset=".45" stop-color="#a9c957"/><stop offset="1" stop-color="#3e5a18"/></linearGradient><radialGradient id="l"><stop stop-color="#ffd98a" stop-opacity=".75"/><stop offset="1" stop-color="#ffd98a" stop-opacity="0"/></radialGradient></defs><g transform="translate(0 ${h/s-70})"><path d="M35 -300V6" stroke="#2b1a0e" stroke-width="5"/><circle cx="35" cy="86" r="34" fill="url(#l)"/><path d="M20 8h14v72q-7 5-14 0z" fill="url(#v)"/><path d="M36 2h14v64q-7 5-14 0z" fill="url(#v)"/><path d="M20 34h14M36 28h14M20 58h14M36 50h14" stroke="#33490f" stroke-width="2"/><ellipse cx="27" cy="80" rx="6" ry="2.6" fill="#fff0c4"/><ellipse cx="43" cy="66" rx="6" ry="2.6" fill="#fff0c4"/></g></svg></div>`}
+$('lampes').innerHTML=lampe(11,120,1.05)+lampe(36,80,.8)+lampe(58,108,.95)+lampe(80,72,.72);
+
+const pt=(a,r)=>[Math.sin(a)*r,-Math.cos(a)*r].map(v=>v.toFixed(1));
+$('horloge').innerHTML='<circle r="150" fill="#e8c06a"/><circle r="150" fill="#0f3d3f" opacity=".08"/>'+[...Array(12)].map((_,i)=>{const [x,y]=pt((i+1)*Math.PI/6,112);return `<g transform="translate(${x} ${y}) rotate(${i*47})"><ellipse cx="2" cy="4" rx="28" ry="25" fill="#9a7428" opacity=".5"/><ellipse rx="28" ry="25" fill="#4b2a14"/><ellipse rx="24.500" ry="21.500" fill="#d8a263"/><ellipse rx="18" ry="15" fill="none" stroke="#b97e42" stroke-width="1.500"/></g><text x="${x}" y="${+y+7}" text-anchor="middle" font-family="Yeseva One,serif" font-size="21" fill="#2b1608">${i+1}</text>`}).join('')+'<ellipse rx="34" ry="30" fill="#4b2a14"/><ellipse rx="30" ry="26" fill="#d8a263"/><ellipse rx="19" ry="16" fill="none" stroke="#b97e42" stroke-width="1.500"/><g stroke="#1a120c" stroke-linecap="round"><path id="hh" d="M0 8V-48" stroke-width="8"/><path id="hm" d="M0 12V-76" stroke-width="5"/></g><circle r="7" fill="#7d1522"/>';
+const J=['dimanche','lundi','mardi','mercredi','jeudi','vendredi','samedi'];
+const TH={fr:{j:['Dimanche','Lundi','Mardi','Mercredi','Jeudi','Vendredi','Samedi'],o:h=>'Ouvert, ferme à '+h,f:'Fermé',r:(j,h)=>`Fermé, ouvre ${j} à ${h}`,auj:'aujourd’hui',dem:'demain',nb:n=>n+' avis Google',tout:(x,n)=>`${x} sur 5, ${n} avis`},
+ar:{j:['الأحد','الإثنين','الثلاثاء','الأربعاء','الخميس','الجمعة','السبت'],o:h=>'محلول، كيسد مع '+h,f:'مسدود',r:(j,h)=>`مسدود، كيحل ${j} مع ${h}`,auj:'اليوم',dem:'غدا',nb:n=>n+' رأي فـ Google',tout:(x,n)=>`${x} على 5، ${n} رأي`}};
 // Ouvert ou fermé, toujours à l'heure du Maroc
 const min=h=>{const [a,b]=h.split(':');return a*60+ +b};
 function etat(d,m){
@@ -254,28 +376,18 @@ function etat(d,m){
 }
 function heure(){
  const p=Object.fromEntries(new Intl.DateTimeFormat('en-GB',{timeZone:'Africa/Casablanca',weekday:'short',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).formatToParts(new Date()).map(x=>[x.type,x.value]));
- const d=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(p.weekday),e=etat(d,p.hour*60+ +p.minute),t=T[L];
+ const d=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(p.weekday),e=etat(d,p.hour*60+ +p.minute),t=TH[L];
  const s=e.ok?t.o(e.h):e.h?t.r(e.k==0?t.auj:e.k==1?t.dem:t.j[e.d].toLowerCase(),e.h):t.f;
- A('.etat',x=>{x.classList.toggle('ok',!!e.ok);if(x.textContent!=s)x.textContent=s});
+ $('etat').classList.toggle('ok',!!e.ok);if($('etat').textContent!=s)$('etat').textContent=s;$('hh').setAttribute('transform',`rotate(${p.hour%12*30+p.minute/2})`);$('hm').setAttribute('transform',`rotate(${p.minute*6})`);
  $('jours').innerHTML=[1,2,3,4,5,6,0].map(i=>{const h=R.horaires[J[i]];return `<li class="${i==d?'auj':''}"><span>${t.j[i]}</span><bdi dir="${h?'ltr':'auto'}">${h?h.join(' – '):t.f}</bdi></li>`}).join('');
 }
 
-function page(){
- const ar=L=='ar',t=T[L];
- document.documentElement.lang=L;document.dir=ar?'rtl':'ltr';
- txt.forEach(([e,f])=>e.textContent=ar?e.dataset.ar:f);
- $('lang').textContent=ar?'FR':'ع';$('lang').setAttribute('aria-label',ar?'Français':'العربية');
- A('.wa',e=>{e.href='https://wa.me/'+R.whatsapp+'?text='+encodeURIComponent(ar?R.messageAr:R.message)});
- A('.v-note',e=>e.textContent=R.note);A('.v-nb',e=>e.textContent=t.nb(R.nombreAvis));A('.v-tout',e=>e.textContent=t.tout(R.note,R.nombreAvis));
- $('tel').innerHTML=`<bdi dir="ltr">${R.telephone}</bdi>`;$('tel').href='tel:+'+R.whatsapp;$('adr').textContent=R.adresse;$('iti').href=R.itineraire;$('tous').href=R.avisGoogle;
- $('vers').innerHTML=R.carte.map((c,i)=>`<a href="#c${i}">${ar?c.ar:c.titre}</a>`).join('');
- $('menu').innerHTML=R.carte.map((c,i)=>`<section id="c${i}"><h3>${ar?c.ar:c.titre}</h3>${c.texte?`<div class="l"><span>${c.texte}</span></div>`:''}${c.tailles?`<div class="l tt"><span></span>${c.tailles.map(x=>`<b>${x}</b>`).join('')}</div>`:''}${c.plats.map(([n,...p])=>`<div class="l"><span>${n}</span>${p.map(x=>`<b>${x}${c.tailles?'':' dh'}</b>`).join('')}</div>`).join('')}</section>`).join('');
- $('gr').innerHTML=PH.map(([f,a,b],i)=>`<figure><img src="img/${f}-480.webp" srcset="img/${f}-480.webp 480w, img/${f}-900.webp 900w" sizes="(min-width:900px) ${i?'22vw':'45vw'}, ${i?'45vw':'92vw'}" width="480" height="480" loading="lazy" alt="${ar?b:a}"><figcaption>${ar?b:a}</figcaption></figure>`).join('');
- heure();
-}
-$('liste').innerHTML=R.avis.map(()=>'<blockquote><p></p><cite></cite></blockquote>').join('');
-R.avis.forEach((a,i)=>{const b=$('liste').children[i];b.firstChild.textContent=a.texte;b.lastChild.innerHTML=`${a.prenom} <span>${a.date}</span>`});
-$('lang').onclick=()=>{L=L=='ar'?'fr':'ar';try{localStorage.setItem('mt-l',L)}catch{}page();mesure()};
+setInterval(heure,15000);
+
+$('avis-l').innerHTML=R.avis.map(()=>'<blockquote><p style="white-space:pre-line"></p><cite></cite></blockquote>').join('');
+R.avis.forEach((a,i)=>{const b=$('avis-l').children[i];b.firstChild.textContent=a.texte;b.lastChild.innerHTML=`${a.prenom}<small>Avis Google, ${a.date}</small>`});
+const va=s=>$('avis-l').scrollBy({left:s*420,behavior:'smooth'});
+$('av-p').onclick=()=>va(-1);$('av-n').onclick=()=>va(1);
 
 // Le thé : tout dépend de la position dans la page, donc il suit le doigt dans les deux sens
 const sec=$('the'),scene=sec.firstElementChild,flot=$('flot'),calme=matchMedia('(prefers-reduced-motion:reduce)');
@@ -297,9 +409,15 @@ function dessine(){
  $('fin').style.opacity=seg(p,.88,.97);scene.querySelector('.t').style.opacity=1-seg(p,.72,.8);
 }
 const vite=()=>{att||=requestAnimationFrame(dessine)};
-page();mesure();
+function langue(){
+ document.documentElement.lang=L;document.dir=L=='ar'?'rtl':'ltr';
+ fr.forEach((t,e)=>e.textContent=L=='ar'?e.dataset.ar:t);
+ $('lang').textContent=L=='ar'?'FR':'ع';$('lang').setAttribute('aria-label',L=='ar'?'Français':'العربية');
+ menu();panier();heure();mesure();
+}
+$('lang').onclick=()=>{L=L=='ar'?'fr':'ar';save('mt-lang',L);langue()};
+langue();
 addEventListener('scroll',vite,{passive:true});addEventListener('resize',mesure);addEventListener('load',mesure);
-setInterval(heure,20000);document.addEventListener('visibilitychange',()=>document.hidden||heure());
 }
 </script>
 </body>

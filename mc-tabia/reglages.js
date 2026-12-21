@@ -40,7 +40,7 @@ carte: [
     ["Dinde", 38, 48], ["Margarita", 25, 38], ["4 saisons", 44, 57], ["4 fromages", 38, 48],
     ["Thon", 34, 46], ["Viande hachée", 38, 48], ["Fruits de mer", 44, 58], ["Végétarienne", 28, 40] ] },
   { titre: "Pasticcio", ar: "باستيتشيو", plats: [
-    ["Poulet", 35], ["Mixte", 40], ["Viande hachée", 38], ["Escalope", 38], ["Fruits de mer", 42] ] },
+    ["Pasticcio poulet", 35], ["Pasticcio mixte", 40], ["Pasticcio viande hachée", 38], ["Pasticcio escalope", 38], ["Pasticcio fruits de mer", 42] ] },
   { titre: "Burgers", ar: "البرغر", plats: [ ["Crispy burger beef", 48], ["Crispy burger chicken", 48] ] },
   { titre: "Sandwiches", ar: "السندويتشات", plats: [ ["Sandwich tender", 42], ["Sandwich poulet avocat", 31] ] },
   { titre: "Tacos", ar: "الطاكوس", plats: [ ["Tacos Tabi3a", 38], ["Tacos avocat", 45] ] },
@@ -48,8 +48,8 @@ carte: [
     ["Rolls dinde", 37], ["Rolls escalope", 39], ["Rolls mixte", 41], ["Rolls fruits de mer", 40] ] },
   { titre: "Wraps", ar: "الراپ", plats: [ ["Wrap escalope", 40], ["Wrap mixte", 42] ] },
   { titre: "Salades", ar: "السلطات", plats: [
-    ["Avocat aux crevettes", 39], ["Fruits de mer", 47], ["Mç Tabi3a", 43], ["Crudités", 37],
-    ["Royal Mç Tabi3a", 56], ["Mt royal", 60], ["Mexicaine au thon", 34], ["Mexicaine au poulet", 37] ] },
+    ["Salade avocat aux crevettes", 39], ["Salade fruits de mer", 47], ["Salade Mç Tabi3a", 43], ["Salade crudités", 37],
+    ["Salade royal Mç Tabi3a", 56], ["Salade Mt royal", 60], ["Salade mexicaine au thon", 34], ["Salade mexicaine au poulet", 37] ] },
   { titre: "Jus", ar: "العصائر", plats: [
     ["Soussi avec lait", 22], ["Soussi avec orange", 24], ["Detox", 24], ["Sahara", 24],
     ["Avocat avec lait", 21], ["Avocat avec orange", 23], ["Avocat avec fruits secs", 24],
